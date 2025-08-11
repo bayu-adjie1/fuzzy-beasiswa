@@ -1,0 +1,1 @@
+Website sederhana untuk tes kelayakan beasiswa menggunakan metode Fuzzy Logic. Proses perhitungan dan pengambilan keputusan dilakukan dengan Python, sedangkan antarmuka web dibangun menggunakan PHP untuk menampilkan hasil secara interaktif.
