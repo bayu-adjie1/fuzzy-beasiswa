@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --bgColor: #f0f2f5;
+  --primaryColor: #fff;
+  --secondaryColor: #333;
+  --tersierColor: #5f6368;
+  --buttonColor: #4285f4;
+  --fontSizeBase: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: var(--bgColor);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--secondaryColor);
+}
+
+.container {
+  background-color: var(--primaryColor);
+  width: 600px;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.header {
+  margin: 8px 14px;
+}
+
+.header p {
+  color: var(--tersierColor);
+  font-size: var(--fontSizeBase);
+  font-weight: 500;
+}
+
+.main {
+  margin-top: 38px;
+}
+
+.input-box {
+  margin: 0 12px;
+}
+
+label {
+  font-weight: 600;
+  color: var(--tersierColor);
+}
+
+input {
+  margin-top: 8px;
+  margin-bottom: 20px;
+  padding: 8px 12px;
+  width: 100%;
+  height: 45px;
+  border: 1px solid #5f636875;
+}
+
+input:focus {
+  color: var(--secondaryColor);
+  font-weight: 600;
+}
+
+.button {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.button a,
+button {
+  text-decoration: none;
+  border-radius: 8px;
+  border: none;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 10px 8px;
+}
+
+.button button {
+  background-color: var(--buttonColor);
+  color: var(--primaryColor);
+  transition: background-color 0.3s ease;
+}
+
+.button button:hover {
+  background-color: #2b5aa5;
+}
+
+.button a.kembali {
+  background-color: var(--tersierColor);
+  color: var(--bgColor);
+  transition: background-color 0.3s ease;
+}
+
+.button a.kembali:hover {
+  background-color: var(--secondaryColor);
+}

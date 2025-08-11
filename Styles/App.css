@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --bgColor: #f0f2f5;
+  --primaryColor: #fff;
+  --secondaryColor: #333;
+  --tersierColor: #5f6368;
+  --buttonColor: #4285f4;
+  --fontSizeBase: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: var(--bgColor);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  background-color: var(--primaryColor);
+  color: var(--secondaryColor);
+  margin: 12px 0;
+  padding: 24px 8px;
+  border-radius: 8px;
+  width: 840px;
+  text-align: center;
+}
+
+.header h1 {
+  margin-top: 12px;
+  text-transform: uppercase;
+  font-size: 24px;
+}
+
+.header p {
+  color: var(--tersierColor);
+  letter-spacing: 2px;
+  font-size: var(--fontSizeBase);
+}
+
+.hero {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+}
+
+.hero-left {
+  text-transform: uppercase;
+  font-size: 12px;
+  color: var(--tersierColor);
+}
+
+.hero-right a {
+  text-decoration: none;
+  color: var(--primaryColor);
+  background-color: var(--buttonColor);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+a:hover {
+  background-color: #3164b8;
+}
+
+.main {
+  margin: 12px 0 16px;
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  display: block;
+  width: 750px;
+  border-collapse: collapse;
+}
+
+thead td {
+  text-align: center;
+  font-weight: 600;
+  padding: 10px 14px;
+  color: var(--secondaryColor);
+}
+
+td {
+  padding: 4px 12px;
+  border: 1px solid var(--tersierColor);
+  font-weight: 500;
+  color: var(--tersierColor);
+}
+
+td a {
+  text-decoration: none;
+  color: var(--primaryColor);
+  margin: 4px 2px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+td .aksi {
+  display: flex;
+  justify-content: center;
+}
+
+td a.edit {
+  background-color: var(--buttonColor);
+}
+
+td a.delete {
+  background-color: rgb(226, 18, 18);
+}
+
+td.nodata {
+  text-align: center;
+  height: 50vh;
+  color: var(--secondaryColor);
+  font-weight: 500;
+  background-color: #c2c6ca41;
+  border: 1px solid #5f636848;
+}
